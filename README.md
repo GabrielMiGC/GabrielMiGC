@@ -1,57 +1,64 @@
-# Hi there, I'm GabrielMiGC 👋
+# Hi there, I'm Gabriel Miranda 👋
 
-Welcome to my GitHub profile! I'm a software developer college student with a focus on Database development, Data Science and some Web Development. Here you'll find a collection of my projects, side-projects, and contributions.
+**Data Engineer & Backend Developer** · Co-founder of Miranda Labs
+
+I build data pipelines, APIs and SaaS platforms with PostgreSQL at the core.
 
 ## About Me
 
-- **Name:** Gabriel Miranda G.C
-- **Location:** Ceará & Bahia - Brazil
-- **Interests:** Software Development, Open Source, Databases, Machine Learning, Web Development, ETL
-- **Languages:** JavaScript, Python, C, and more...
+- 📍 Bom Jesus da Lapa, Bahia - Brazil
+- 💼 Co-Founder & Software Engineer at **Miranda Labs** (since 2025)
+- 🎓 B.Sc. in Computer Science, Universidade Federal do Ceará (2021 - 2026)
+- 📚 Postgraduate Certificate in Cloud Computing Architecture & Design, Estácio (in progress)
+- 🤖 Daily practitioner of agentic engineering (Claude Code, MCP, context and harness engineering)
+- 🌐 Portfolio: [gabrielmigc.github.io](https://gabrielmigc.github.io)
 
-## GitHub Stats
+## Tech Stack
 
-![GabrielMiGC's GitHub stats](https://github-readme-stats.vercel.app/api?username=GabrielMiGC&show_icons=true&theme=radical)
+- **Languages:** Python, SQL, TypeScript, JavaScript, C#, Rust, Kotlin
+- **Data:** PySpark, Databricks (Medallion architecture), ETL/ELT, Web Scraping, Power BI
+- **Backend:** Node.js, Fastify, NestJS, FastAPI, Django, .NET 8, Next.js
+- **Databases & Messaging:** PostgreSQL, PL/pgSQL, pgvector, Redis, BullMQ, RabbitMQ, Prisma
+- **Cloud & Infra:** AWS (ECS, RDS, S3, CloudFront), Terraform, Docker, Kubernetes, Linux
+- **Quality & Observability:** GitHub Actions, Vitest, Playwright, Pytest, Prometheus, Grafana, Loki, Sentry
+- **AI:** RAG, embeddings, LLM orchestration, evals and guardrails
 
-## Top Languages
+## Currently Building
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMiGC&layout=compact&theme=radical)
+### Orkestra (Miranda Labs)
+Operational and financial event management platform with digital wallets.
+- API with Fastify, TypeScript, Prisma and PostgreSQL 17
+- Data pipeline with PySpark and Databricks (Medallion) into AWS S3, feeding BI dashboards
+- AWS infrastructure as code with Terraform
+- Public proof of concept of the ETL pipelines: [Orkestra-ETL](https://github.com/GabrielMiGC/Orkestra-ETL)
 
-## Projects
+### NutriPro (Miranda Labs)
+Multi-tenant SaaS for health professionals, in production.
+- Next.js, Prisma, PostgreSQL with Row Level Security, Redis/BullMQ
+- AI assistant with RAG over scientific articles (pgvector)
+- Rust microservice for PDF text extraction and WhatsApp integration
 
-Here are some of the projects I've worked on:
+## Featured Projects
 
-1. **[Jade](https://github.com/GabrielMiGC/Jade)**
-   - Description: A virtual Jewelry, made with CSS, Node.js, with a database made with MySQL and running on docker. Made with a team of dutyful colleagues.
-   - Technologies: HTML, CSS, JS, NODE, MySQL, Docker.
-2. **[Orkestra (ETL Pipeline)](https://github.com/GabrielMiGC/Orkestra-ETL)**
-   - Description: A demonstration and POC pipeline for Orkestra (a Miranda Labs project), made entirely on Databricks using PySpark and SQL.
-   - Technologies: PostgreSQL, Databricks, Spark.
-3. **[N-Puzzle Solver](https://github.com/GabrielMiGC/N-Puzzle)**
-   - Description: An IA solver for the N-Puzzle game, using A* (A Star) algorithms.
-   - Technologies: Python
-4. **[Excite-Bike](https://github.com/GabrielMiGC/Excite-Bike-remake-)**
-   - Description: A attemptive of remake of the NES game Excite Bike, made entirely in python using OpenGL for a college assignment.
-   - Technologies: Python, OpenGL, Blender.
-5. **[UFCGate](https://github.com/GabrielMiGC/UFCGate)**
-   - Description: Biometric authentication system designed to elevate the security levels at UFC - Campus Russas (my uni).
-   - Technologies: Python (Djngo + PySerial), Arduino, Docker, PostgreSQL
+| Project | Description | Tech |
+|---|---|---|
+| [Hospital Siting](https://github.com/GabrielMiGC/hospital-siting) | Data foundation to indicate where to build general hospitals in Bahia, with raw → silver → gold layers | Python, PostGIS, Airflow, OSRM |
+| [UFCGate](https://github.com/GabrielMiGC/UFCGate) | Biometric authentication and lab access control for UFC - Campus Russas | Django, PostgreSQL, Arduino, Docker |
+| ClearSpeak | Mobile app that turns documents into audio, with on-device OCR and speech synthesis | React Native, TypeScript, Kotlin |
+| ClickEntrega | Delivery API with real-time order status | .NET 8, EF Core, PostgreSQL, RabbitMQ, SignalR |
+| TEA System | Behavioral logging and reporting platform for children with Autism Spectrum Disorder | Kubernetes (bare-metal) |
+| [N-Puzzle Solver](https://github.com/GabrielMiGC/N-Puzzle) | N×N puzzle solver with five different algorithms, including A* | Python |
+| [Excite Bike Remake](https://github.com/GabrielMiGC/Excite-Bike-remake-) | Remake of the NES classic, built for a Computer Graphics course | Python, OpenGL, Blender |
+| [Jade](https://github.com/GabrielMiGC/Jade) | Virtual jewelry store, built with a team | HTML, CSS, Node.js, MySQL, Docker |
 
-Personal Projects i'm working on at the moment:
-1. **[NutriPro]**
-   - Description: SaaS project directed to nutritionists.
-   - Technologies: TypeScript, Docker, PostgreSQL, Z-API, Google Cloud.
+## Experience & Research
 
+- **Database & Backend Engineering Intern**, UFC - EPRA (2025 - 2026): inventory management system with PostgreSQL, PL/pgSQL, Node.js and Docker
+- **Research Assistant**, NEMO - UFC (2024 - 2026): data cleaning and preprocessing pipelines for applied Machine Learning and optimization research
 
 ## Get in Touch
 
-- **Emails:** [gabrielMGC@proton.me](mailto:gabrielMGC@proton.me)
-- **LinkedIn:** [Gabriel Miranda](www.linkedin.com/in/gabrielmgc)
+- 📧 [gabrielMGC@proton.me](mailto:gabrielMGC@proton.me)
+- 💼 [linkedin.com/in/gabrielmgc](https://www.linkedin.com/in/gabrielmgc)
 
 Feel free to reach out if you have any questions, suggestions, or just want to connect!
-
-## Support
-
-If you like my work, consider connecting on LinkedIn!
-
-Thank you for visiting my profile!
